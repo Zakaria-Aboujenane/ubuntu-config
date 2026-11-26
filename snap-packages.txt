@@ -1,0 +1,9 @@
+brave 
+chromium 
+code --classic
+cups 
+drawio 
+firefox 
+intellij-idea --classic
+spotify 
+thunderbird 
